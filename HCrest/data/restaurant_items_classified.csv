@@ -1,0 +1,507 @@
+restaurant_name,city,zipcode,menu_item,diet_category
+2 Go Convenience & Deli,Savage,20763,"Roast Beef Sandwich w/ Mustard, Lettuce,",non-vegetarian
+2 Go Convenience & Deli,Savage,20763,Tomato,unknown
+2 Go Convenience & Deli,Savage,20763,Tuna Salad Sandwich on Whole Wheat Bread w/ Lettuce,non-vegetarian
+2 Go Convenience & Deli,Savage,20763,Tomato,unknown
+Abby's Gourmet CafÃÂ©,Columbia,21046,Greenwich Turkey,non-vegetarian
+Abby's Gourmet CafÃÂ©,Columbia,21046,Spinach Florentine Omelette (No Cheese) w/ Fruit Cup,vegetarian
+Abby's Gourmet CafÃÂ©,Columbia,21046,Oriental Salad,unknown
+Abby's Gourmet CafÃÂ©,Columbia,21046,Georgian (w/o Cheese) w/ Fruit Cup,vegetarian
+Abby's Gourmet CafÃÂ©,Columbia,21046,The First  Lady (w/o Cheese) w/ Fruit Cup,vegetarian
+AlexandraÃ¢??s Restaurant,Ellicott City,21042,Herb Crusted Tuna w/      Parsley Emulsion on the Side,non-vegetarian
+AlexandraÃ¢??s Restaurant,Ellicott City,21042,Roasted Poblano Relleno w/   Extra Filling,unknown
+AlexandraÃ¢??s Restaurant,Ellicott City,21042,Chipotle Sour Cream,vegetarian
+AlexandraÃ¢??s Restaurant,Ellicott City,21042,Spinach Arugula Salad w/ Chilled Shrimp (No Goat Cheese),non-vegetarian
+AlexandraÃ¢??s Restaurant,Ellicott City,21042,w/ Tangerine Vinaigrette on the Side,unknown
+Anna's Coffee Roastery,Columbia,21045,Omelet Sandwich on English Muffin w/ Strawberry Chobani,vegetarian
+Anna's Coffee Roastery,Columbia,21045,Full Powerhouse Sandwich (No Cheese) w/ Real! Veggie Chips Baked,vegetarian
+Aramark Java City (Java City Micros Systems in PatTrac),Columbia,21046,Egg Sandwich on English Muffin (No Cheese) w/ Fruit Cup,vegetarian
+Aramark Java City (Java City Micros Systems in PatTrac),Columbia,21046,Dannon Light & Fit Yogurt,vegetarian
+Aramark Java City (Java City Micros Systems in PatTrac),Columbia,21046,"Chicken Breast Sandwich on Multigrain Bread w/ Light Mayo, Carrots,",non-vegetarian
+Aramark Java City (Java City Micros Systems in PatTrac),Columbia,21046,Pickle Spear,unknown
+Aramark Java City (Java City Micros Systems in PatTrac),Columbia,21046,Turkey Burger w/ Baked Beans,non-vegetarian
+Aramark Java City (Java City Micros Systems in PatTrac),Columbia,21046,Carrots,unknown
+Asian Express,Laurel,20723,Diet Tofu w/ Mixed Vegetables,vegan
+Asian Express,Laurel,20723,Diet Shrimp w/ Mixed Vegetables,non-vegetarian
+Asian Express,Laurel,20723,Diet Chicken w/ Broccoli,non-vegetarian
+Azul 17,Columbia,21045,Red Snapper Ceviche,non-vegetarian
+Azul 17,Columbia,21045,Grouper Ceviche,unknown
+Azul 17,Columbia,21045,Nopalito Asado w/ Frijoles Negros,unknown
+Bagel Bin & Deli,Columbia,21046,"Multigrain Bagel w/ Egg Whites, Lettuce, Tomato,",vegetarian
+Bagel Bin & Deli,Columbia,21046,American Cheese,vegetarian
+Bagel Bin & Deli,Columbia,21046,The Lite Flight (w/o Cheese),vegetarian
+Bagel Bin & Deli,Columbia,21046,Side of Pasta Salad,unknown
+Bagel Bin & Deli,Columbia,21046,Veggie Treat w/ Hummus (w/o Cheese),vegan
+Bagel Bin & Deli,Columbia,21046,Side of Pasta Salad,unknown
+Bagel Bin & Deli,Ellicott City,21042,"Whole Grain Bagel w/ Egg, Lettuce, Tomato,",vegetarian
+Bagel Bin & Deli,Ellicott City,21042,American Cheese,vegetarian
+Bagel Bin & Deli,Ellicott City,21042,Bagel Sandwich on Whole Grain Bagel w/ Hummus,vegan
+Bagel Bin & Deli,Ellicott City,21042,Veggies,vegetarian
+Bagel Bin & Deli,Columbia,21044,"Whole Wheat Bagel w/ Eggbeaters, Cheese, Lettuce,",vegetarian
+Bagel Bin & Deli,Columbia,21044,Tomato,unknown
+Bagel Bin & Deli,Columbia,21044,"Egg White Veggie Omelet w/ Spinach, Carrots,",vegetarian
+Bagel Bin & Deli,Columbia,21044,Broccoli,unknown
+Bagel Bin & Deli,Columbia,21044,Whole Wheat Bagel,unknown
+Bagel Bin & Deli,Columbia,21044,Fruit Cup,unknown
+Bagel Bin & Deli,Columbia,21044,Rabbit Bagel Sandwich on Whole Wheat Bagel w/ Hummus,vegan
+Bagel Bin & Deli,Columbia,21044,Veggies,vegetarian
+Baja Fresh,Columbia,21045,ÃÂ½ To Go: Skinny Chicken Bowl,non-vegetarian
+Baja Fresh,Columbia,21045,Grilled Wahoo Baja Ensalada,non-vegetarian
+Baja Fresh,Columbia,21045,3 Chicken Traditional Baja Tacos,non-vegetarian
+Baja Fresh,Columbia,21045,3 Shrimp Traditional Baja Tacos,non-vegetarian
+Bar-B-Que House,Laurel,20723,Grilled Chicken Sandwich w/ Side of Regular Collard Greens,non-vegetarian
+Bar-B-Que House,Laurel,20723,Pit Beef Sandwich w/ Side of Regular Collard Greens,non-vegetarian
+Bar-B-Que House,Laurel,20723,Pit Turkey Sandwich w/ Side of Regular Collard Greens,non-vegetarian
+Bar-B-Que House,Laurel,20723,Grilled Fish Sandwich w/ Side of Regular Collard Greens,non-vegetarian
+Bob Evans,Columbia,21045,FFTF: Apple Cranberry Spinach Salad w/ Dressing on the Side,unknown
+Bob Evans,Columbia,21045,FFTF: Grilled Chicken Breast,non-vegetarian
+Bob Evans,Columbia,21045,FFTF: Veggie Omelet,vegetarian
+Bob Evans,Columbia,21045,FFTF: Grilled Salmon Filet,non-vegetarian
+Bob Evans,Columbia,21045,FFTF: Potato Crusted Flounder,non-vegetarian
+Bob Evans,Ellicott City,21043,FFTF: Apple Cranberry Spinach Salad w/ Dressing on the Side,unknown
+Bob Evans,Ellicott City,21043,FFTF: Grilled Chicken Breast,non-vegetarian
+Bob Evans,Ellicott City,21043,FFTF: Veggie Omelet,vegetarian
+Bob Evans,Ellicott City,21043,FFTF: Grilled Salmon Filet,non-vegetarian
+Bob Evans,Ellicott City,21043,FFTF: Potato Crusted Flounder,non-vegetarian
+Bon Fresco,Columbia,21045,Picante Chicken Breast Sandwich on Walnut Whole Wheat Bread,non-vegetarian
+Bon Fresco,Columbia,21045,Fresh Roasted Turkey Breast Sandwich,non-vegetarian
+C&B Deli,Ellicott City,21043,Turkey Sandwich w/ Lettuce,non-vegetarian
+C&B Deli,Ellicott City,21043,Tomato,unknown
+C&B Deli,Ellicott City,21043,Chicken Salad Sandwich w/ Lettuce,non-vegetarian
+C&B Deli,Ellicott City,21043,Tomato,unknown
+CafÃÂ© Bagel,Elkridge,21075,Healthy Morning w/ Fruit Cup,unknown
+CafÃÂ© Bagel,Elkridge,21075,The Lite Flight (w/o Cheese),vegetarian
+CafÃÂ© Bagel,Elkridge,21075,Side of Pasta Salad,unknown
+CafÃÂ© Bagel,Elkridge,21075,Veggie Treat w/ Hummus (w/o Cheese),vegan
+CafÃÂ© Bagel,Elkridge,21075,Side of Pasta Salad,unknown
+CafÃÂ© David (David's Natural Market on PatTrac),Columbia,21044,Turkey Sandwich on Ezekiel Bread (w/o Cheese),non-vegetarian
+CafÃÂ© David (David's Natural Market on PatTrac),Columbia,21044,Vegan Powerhouse Sandwich,vegan
+CafÃÂ© David (David's Natural Market on PatTrac),Columbia,21044,Boca Burger (w/o Cheese) w/ Side Salad,vegetarian
+CafÃÂ© on the Quad- HCC,Columbia,21044,Garlic,unknown
+CafÃÂ© on the Quad- HCC,Columbia,21044,"Rosemary Chicken Breast w/ Brown Rice, Broccoli, Cauliflower,",non-vegetarian
+CafÃÂ© on the Quad- HCC,Columbia,21044,a Whole Wheat Roll,unknown
+CafÃÂ© on the Quad- HCC,Columbia,21044,Baked Teriyaki Flounder w/ Brown Rice,non-vegetarian
+CafÃÂ© on the Quad- HCC,Columbia,21044,Steamed Broccoli,unknown
+Casual Gourmet,Glenwood,21738,Veggie Breakfast Sandwich on Plain Bagel w/o Cheese,vegetarian
+Casual Gourmet,Glenwood,21738,Buffalo Turkey Breakfast Sandwich,non-vegetarian
+Casual Gourmet,Glenwood,21738,Grilled Chicken Parmesan Sandwich w/o Cheese,non-vegetarian
+Casual Gourmet,Glenwood,21738,Mediterranean Vegetable Sandwich w/o Cheese,vegetarian
+Cazabe Restaurant,Jessup,20794,Chicken Caesar Salad w/ Dressing on the Side,non-vegetarian
+Cazabe Restaurant,Jessup,20794,Grilled Chicken Breast,non-vegetarian
+Cazabe Restaurant,Jessup,20794,Offers Healthy Sides/Substitutions,unknown
+Charter Deli,Columbia,21044,"Grilled Chicken Sandwich on Kaiser Roll w/ Lettuce, Tomato,",non-vegetarian
+Charter Deli,Columbia,21044,Mayonnaise,unknown
+Charter Deli,Columbia,21044,"Veggie Burger on Kaiser Roll w/ Lettuce, Tomato,",vegetarian
+Charter Deli,Columbia,21044,American Cheese,vegetarian
+Charter Deli,Columbia,21044,"Scrambled Eggbeaters Sandwich w/ American Cheese, Tomato,",vegetarian
+Charter Deli,Columbia,21044,an Apple,unknown
+Cha Ya Asian Bistro,Columbia,21045,Lunch Chicken Teriyaki w/ Side Salad,non-vegetarian
+Cha Ya Asian Bistro,Columbia,21045,Shrimp Pad Thai,non-vegetarian
+Cha Ya Asian Bistro,Columbia,21045,Lunch Chicken Thai Basil w/ Side Salad,non-vegetarian
+Cha Ya Asian Bistro,Columbia,21045,Twister Roll,unknown
+Cheeburger Cheeburger,Columbia,21045,Grilled Chicken Breast Wrap on Wheat w/ Lettuce,non-vegetarian
+Cheeburger Cheeburger,Columbia,21045,Tomato,unknown
+Cheeburger Cheeburger,Columbia,21045,ÃÂ½ To Go: Veggie Burger Wrap on Wheat w/ Lettuce,vegetarian
+Cheeburger Cheeburger,Columbia,21045,Tomato,unknown
+Cheeburger Cheeburger,Columbia,21045,"Grilled Chicken Salad w/ Cucumber, Grape Tomatoes,",non-vegetarian
+Cheeburger Cheeburger,Columbia,21045,Onion (w/ Dressing on the Side),unknown
+Chick-fil-A,Columbia,21044,Chargrilled Chicken Sandwich,non-vegetarian
+Chick-fil-A,Columbia,21044,Medium Fruit Cup,unknown
+Chick-fil-A,Columbia,21044,*KIDÃ¢??S MENU ITEM*: 4-Count Grilled Chicken Nuggets w/ Small Fruit Cup,non-vegetarian
+Chick-fil-A,Columbia,21044,Plain Low-Fat 1% Milk,unknown
+Chick-fil-A,Columbia,21044,Chargrilled Chicken Garden Salad (w/ Reduced-Fat Berry Balsamic Vinaigrette),non-vegetarian
+Chick-fil-A,Columbia,21044,Large Fruit Cup,unknown
+Chick-fil-A,Columbia,21045,Chargrilled Chicken Sandwich,non-vegetarian
+Chick-fil-A,Columbia,21045,Medium Fruit Cup,unknown
+Chick-fil-A,Columbia,21045,*KIDÃ¢??S MENU ITEM*: 4-Count Grilled Chicken Nuggets w/ Small Fruit Cup,non-vegetarian
+Chick-fil-A,Columbia,21045,Plain Low-Fat 1% Milk,unknown
+Chick-fil-A,Columbia,21045,Chargrilled Chicken Garden Salad (w/ Reduced-Fat Berry Balsamic Vinaigrette),non-vegetarian
+Chick-fil-A,Columbia,21045,Large Fruit Cup,unknown
+Chick-fil-A,Columbia,21045,Chargrilled Chicken Sandwich,non-vegetarian
+Chick-fil-A,Columbia,21045,Medium Fruit Cup,unknown
+Chick-fil-A,Columbia,21045,*KIDÃ¢??S MENU ITEM*: 4-Count Grilled Chicken Nuggets w/ Small Fruit Cup,non-vegetarian
+Chick-fil-A,Columbia,21045,Plain Low-Fat 1% Milk,unknown
+Chick-fil-A,Columbia,21045,Chargrilled Chicken Garden Salad (w/ Reduced-Fat Berry Balsamic Vinaigrette),non-vegetarian
+Chick-fil-A,Columbia,21045,Large Fruit Cup,unknown
+Chick-fil-A,Laurel,20723,Chargrilled Chicken Sandwich,non-vegetarian
+Chick-fil-A,Laurel,20723,Medium Fruit Cup,unknown
+Chick-fil-A,Laurel,20723,*KIDÃ¢??S MENU ITEM*: 4-Count Grilled Chicken Nuggets w/ Small Fruit Cup,non-vegetarian
+Chick-fil-A,Laurel,20723,Plain Low-Fat 1% Milk,unknown
+Chick-fil-A,Laurel,20723,Chargrilled Chicken Garden Salad (w/ Reduced-Fat Berry Balsamic Vinaigrette),non-vegetarian
+Chick-fil-A,Laurel,20723,Large Fruit Cup,unknown
+Coho Grill,Columbia,21044,Watermelon Salad w/ Shrimp (No Feta) w/ French Bread,non-vegetarian
+Coho Grill,Columbia,21044,Dressing on the Side,unknown
+Coho Grill,Columbia,21044,Chicken Avocado Wrap (Ranch on the Side) w/ Fruit,non-vegetarian
+Coho Grill,Columbia,21044,Jumbo Lump Crab Cake w/ Summer Squash Medley or Steamed Broccoli,non-vegetarian
+Coho Grill,Columbia,21044,Grilled Chicken Strawberry Salad w/ French Bread,non-vegetarian
+Coho Grill,Columbia,21044,Dressing on the Side,unknown
+Coho Grill,Columbia,21044,Grilled Portabella Mushroom w/ Chicken (No Bleu Cheese) w/ Fruit,non-vegetarian
+Cosi,Columbia,21045,Light Tandori Chicken Sandwich (w/ Baby Carrots),non-vegetarian
+Cosi,Columbia,21045,Light Turkey Sandwich (w/ Baby Carrots),non-vegetarian
+Cosi,Columbia,21045,Light Bombay Chicken Salad,non-vegetarian
+Courtyard Bistro (Columbia Courtyard Hotel in PatTrac),Columbia,21045,Healthy Start w/o Bacon,non-vegetarian
+Courtyard Bistro (Columbia Courtyard Hotel in PatTrac),Columbia,21045,Cheese,vegetarian
+Courtyard Bistro (Columbia Courtyard Hotel in PatTrac),Columbia,21045,Asian Chicken Salad w/ Dressing on the Side,non-vegetarian
+Ellicott Mills Brewing Co.,Ellicott City,21043,Grilled Tuna Sandwich w/ Side Salad (w/ Dressing on the Side),non-vegetarian
+Ellicott Mills Brewing Co.,Ellicott City,21043,Grilled Tuna Salad (w/ Dressing on the Side),non-vegetarian
+Ellicott Mills Brewing Co.,Ellicott City,21043,Mandarin Chicken Salad (w/ Raspberry Walnut Vinaigrette on the Side),non-vegetarian
+Frank's Diner,Jessup,20794,Spanish Omelet w/ Egg Whites,vegetarian
+Frank's Diner,Jessup,20794,Grilled Pork Chop Senior Portion,non-vegetarian
+Frank's Diner,Jessup,20794,Broiled Tilapia Senior Portion,non-vegetarian
+Frank's Diner,Jessup,20794,3 Sweet Potato Pancakes w/ One Fresh Egg,vegetarian
+Frank's Diner,Jessup,20794,Applesauce,unknown
+Great Sage,Clarksville,21029,Seasonal Chili/Stew,unknown
+Great Sage,Clarksville,21029,Pumpkin Enchiladas w/o Cilantro Ã¢??Sour CreamÃ¢??,vegetarian
+Great Sage,Clarksville,21029,Seasonal Burger (w/o Kaiser Roll) w/ Seasonal Vegetable Side,unknown
+Hanamura Japanese Restaurant,Columbia,21045,Healthy Maki,unknown
+Hanamura Japanese Restaurant,Columbia,21045,Edamame,vegan
+Hanamura Japanese Restaurant,Columbia,21045,Yaki Soba w/ Chicken,non-vegetarian
+Hanamura Japanese Restaurant,Columbia,21045,Uses Recyclable To-Go Boxes,unknown
+Hickory Ridge Grill,Columbia,21044,AndreaÃ¢??s Vegan Delight,vegan
+Hickory Ridge Grill,Columbia,21044,Chicken Kabob Lunch,non-vegetarian
+Hickory Ridge Grill,Columbia,21044,Offers Healthy Sides/Substitutions,unknown
+HoneyBaked Ham,Ellicott City,21042,Garden Salad w/ Grilled Chicken,non-vegetarian
+HoneyBaked Ham,Ellicott City,21042,Grilled Chicken Caesar Salad,non-vegetarian
+Houlihan's,Elkridge,21075,Spinach Salad w/ Chicken (Dressing on the Side),non-vegetarian
+Houlihan's,Elkridge,21075,"*KIDÃ¢??S MENU ITEM*: Grilled Chicken Sandwich w/ Carrots, Strawberries,",non-vegetarian
+Houlihan's,Elkridge,21075,Water,unknown
+Houlihan's,Elkridge,21075,Chips,unknown
+Houlihan's,Elkridge,21075,Salsa Side,unknown
+Houlihan's,Elkridge,21075,ÃÂ½ To Go: Herb Grilled Chicken w/ Broccoli,non-vegetarian
+Houlihan's,Elkridge,21075,Grilled Salt,unknown
+Houlihan's,Elkridge,21075,Pepper Salmon w/ Asparagus,non-vegetarian
+Houlihan's,Elkridge,21075,White Rice (4 oz. Petite Filet),unknown
+Hunan China,Laurel,20723,Small Hunan Chicken,non-vegetarian
+Hunan China,Laurel,20723,Small Shrimp w/ Lobster Sauce,non-vegetarian
+Hunan China,Laurel,20723,Offers Small Portion Sizes Throughout the Day,unknown
+Industrial Deli,Columbia,21045,Malibu Salad,unknown
+Industrial Deli,Columbia,21045,AM Club w/o Bacon,non-vegetarian
+Industrial Deli,Columbia,21045,Albacore Tuna Wrap on White Tortilla w/ Fruit Cup Side,non-vegetarian
+JaeÃ¢??s Deli,Columbia,21046,Grilled Chicken Wrap w/ Honey Mustard on the Side,non-vegetarian
+JaeÃ¢??s Deli,Columbia,21046,Vegetarian Omelet with Egg Whites,vegetarian
+JaeÃ¢??s Deli,Columbia,21046,Grilled Chicken Salad w/ Dressing on the Side,non-vegetarian
+JaeÃ¢??s Grill,Columbia,21046,Grilled Chicken Wrap w/ Honey Mustard on the Side,non-vegetarian
+JaeÃ¢??s Grill,Columbia,21046,Vegetarian Omelet with Egg Whites,vegetarian
+JaeÃ¢??s Grill,Columbia,21046,Grilled Chicken Salad w/ Dressing on the Side,non-vegetarian
+Jilly's Bar & Grill,Ellicott City,21042,Grilled Salmon Dinner,non-vegetarian
+Jilly's Bar & Grill,Ellicott City,21042,Broiled Scallops,non-vegetarian
+Jilly's Bar & Grill,Ellicott City,21042,Wednesday Special: Lime Cilantro Grilled Shrimp,non-vegetarian
+Jimmy John's,Columbia,21045,#1 Pepe (Customized),unknown
+Jimmy John's,Columbia,21045,#2 Big John (Customized),unknown
+Jimmy John's,Columbia,21045,#4 Turkey Tom (Customized),non-vegetarian
+JoeÃ¢??s Place,Columbia,21045,Amazing Turkey Powerhouse (w/o Cheese),non-vegetarian
+JoeÃ¢??s Place,Columbia,21045,The HumVee,unknown
+JoeÃ¢??s Place,Columbia,21045,Grilled Chicken Wrap (w/o Cheese),non-vegetarian
+JoeÃ¢??s Place,Columbia,21045,Funny Bunny Rabbit (w/o Cheese),vegetarian
+JoeÃ¢??s Place,Columbia,21045,Designates Healthy Menu Items on their menus with the Healthy Howard fork,unknown
+JohnnyÃ¢??s Bistro on Main,Ellicott City,21043,The Bistro w/ Williamsburg Slaw,unknown
+JohnnyÃ¢??s Bistro on Main,Ellicott City,21043,Atlantic Salmon Salad w/ French Baguette,non-vegetarian
+JohnnyÃ¢??s Bistro on Main,Ellicott City,21043,Utilizes Ingredients from Local Farms/Markets,unknown
+Judge's Bench,Ellicott City,21043,Drunken Steamed Shrimp w/ Celery Sticks nd BBQ Tofu Sandwich w/ Celery Sticks,non-vegetarian
+Judge's Bench,Ellicott City,21043,Spicy Black Bean Burrito,vegan
+Judge's Bench,Ellicott City,21043,Grilled Chicken Club Sandwich (w/o Bacon) w/ Tortilla Chips (w/ Mayo on the Side),non-vegetarian
+Katana Sushi,Clarksville,21029,Chicken Teriyaki w/ White Rice,non-vegetarian
+Katana Sushi,Clarksville,21029,Green Salad,unknown
+Katana Sushi,Clarksville,21029,Sushi Lunch w/ Green Salad,unknown
+KokoÃ¢??s Deli and Salad Bar,Columbia,21046,Veggie Sandwich w/ Hummus,vegan
+KokoÃ¢??s Deli and Salad Bar,Columbia,21046,Pepper Jack Cheese,vegetarian
+KokoÃ¢??s Deli and Salad Bar,Columbia,21046,Turkey (Low Salt/Low Fat) Sandwich,non-vegetarian
+KokoÃ¢??s Deli and Salad Bar,Columbia,21046,Sushi Lunch w/ Green Salad,unknown
+La Fiesta,Columbia,21045,Mexican Chicken Spinach Salad w/ Dressing on the Side,non-vegetarian
+La Fiesta,Columbia,21045,Fiesta Camarones (w/o Rice) w/ Side Salad,unknown
+La Madeleine,Columbia,21045,Tuna Salade (Half) w/ Fruit Salade,non-vegetarian
+La Madeleine,Columbia,21045,Smart Choice Omelette (No Baguette) w/ Fruit Salade,vegetarian
+La Palapa Too,Laurel,20723,Mexican Salad w/ Grilled Chicken (no Queso Fresco),non-vegetarian
+La Palapa Too,Laurel,20723,Dressing on the Side,unknown
+La Palapa Too,Laurel,20723,Fish Tacos w/ Mexican Rice,non-vegetarian
+La Palapa Too,Laurel,20723,House Salad,unknown
+La Palapa Too,Laurel,20723,Plato Salud (Vegetarian),vegetarian
+Lakeview Deli,Columbia,21046,Vegetarian Burger w/ Avocado,vegetarian
+Lakeview Deli,Columbia,21046,Fruit Sideand Chicken Breast Sandwich,non-vegetarian
+Lakeview Deli,Columbia,21046,Fruit Side,unknown
+Lakeview Deli,Columbia,21046,PamÃ¢??s Favorite w/ Avocado (w/o Cheese),vegetarian
+Lakeview Deli,Columbia,21046,Fruit Side,unknown
+Las Vegas Tex-Mex Restaurant,Jessup,20794,"Camarones a la Plancha w/ Rice, Beans,",unknown
+Las Vegas Tex-Mex Restaurant,Jessup,20794,2 Corn Tortillas,unknown
+Las Vegas Tex-Mex Restaurant,Jessup,20794,"Pechuga de Pollo w/ Rice, Salad,",unknown
+Las Vegas Tex-Mex Restaurant,Jessup,20794,2 Corn Tortillas,unknown
+Las Vegas Tex-Mex Restaurant,Jessup,20794,Ensalada de Pollo w/ Dressing on the Side,unknown
+LeelynnÃ¢??s Dining Room and Lounge,Ellicott City,21042,Powerhouse Sandwich,unknown
+LeelynnÃ¢??s Dining Room and Lounge,Ellicott City,21042,Shrimp Salad Platter,non-vegetarian
+LeelynnÃ¢??s Dining Room and Lounge,Ellicott City,21042,House Salad w/ Blackened Chicken,non-vegetarian
+LeelynnÃ¢??s Dining Room and Lounge,Ellicott City,21042,Wheat Bread Roll,unknown
+LetÃ¢??s Dish!,Columbia,21045,Check store website/contact store for monthly offerings (http://www.letsdish.com/menus/storemenu.aspx). Look for items with the Ã¢??Heart HealthyÃ¢??,unknown
+LetÃ¢??s Dish!,Columbia,21045,Ã¢??Under 400 CaloriesÃ¢?? icons. LetÃ¢??s Dish also offers Gluten Free dishes. Look for the Ã¢??Gluten Fr,unknown
+Longhorn Steakhouse,Columbia,21045,Lunch- Flavorful Under 500: Renegade Sirloin (6 oz.) w/ Fresh Green Beans,unknown
+Longhorn Steakhouse,Columbia,21045,Lunch- Flavorful Under 500: Sierra Chicken Light Portion (No Sides),non-vegetarian
+Longhorn Steakhouse,Columbia,21045,Lunch- Sierra Chicken (No Sides),non-vegetarian
+Longhorn Steakhouse,Columbia,21045,Dinner- Flavorful Under 500: Grilled Rainbow Trout w/ Fresh Green Beans,unknown
+Longhorn Steakhouse,Columbia,21045,Dinner- Flavorful Under 500: Salmon (7 oz.) w/ Fresh Green Beans,non-vegetarian
+Longhorn Steakhouse,Columbia,21045,Dinner- Renegade Sirloin (6 oz.) (No Sides),unknown
+Mad City Coffee,Columbia,21044,Powerhouse Sandwich,unknown
+Mad City Coffee,Columbia,21044,Garden Salad w/ Chicken,non-vegetarian
+Mad City Coffee,Columbia,21044,Dressing on the Side,unknown
+Morning Star Deli,Jessup,20794,California Grilled Chicken Sandwich (w/ Honey Mustard on the Side),non-vegetarian
+Morning Star Deli,Jessup,20794,Veggie Omelette w/ Egg Whites,vegetarian
+Morning Star Deli,Jessup,20794,Turkey Power House Sandwich (w/ Oil,non-vegetarian
+Morning Star Deli,Jessup,20794,Vinegar or Ranch on the Side),unknown
+Noodles and Company,Columbia,21045,Small Pasta Fresca w/ Shrimp,non-vegetarian
+Noodles and Company,Columbia,21045,Cucumber Tomato Salad,unknown
+Noodles and Company,Columbia,21045,The Med,unknown
+Noodles and Company,Columbia,21045,Small Penne Rosa w/ Shrimp,non-vegetarian
+Noodles and Company,Columbia,21045,Tossed Green Salad w/ Fat-Free Asian Dressing,unknown
+Noodles Corner,Columbia,21045,Veggie Delight w/ Chicken,non-vegetarian
+Noodles Corner,Columbia,21045,Steamed Vegetables with Brown Sauce,unknown
+Noodles Corner,Columbia,21045,Tofu,vegan
+Noodles Corner,Columbia,21045,Thai Mango Chicken,non-vegetarian
+Noodles Corner,Columbia,21045,Shrimp,non-vegetarian
+Olive Garden,Columbia,21045,ÃÂ½ To Go: Dinner Shrimp Primavera,non-vegetarian
+Olive Garden,Columbia,21045,Lunch Venetian Apricot Chicken,non-vegetarian
+Olive Garden,Columbia,21045,*KIDÃ¢??S MENU ITEM*: Whole Wheat Linguine w/ Tomato Sauce,unknown
+Olive Garden,Columbia,21045,Grilled Chicken w/ Side of Steamed Broccoli,non-vegetarian
+Olive Garden,Columbia,21045,Plain Low-Fat 1% Milk,unknown
+Outback Steakhouse,Ellicott City,21043,Grilled Chicken on the Barbie w/ Fresh Seasonal Mixed Veggies,non-vegetarian
+Outback Steakhouse,Ellicott City,21043,Outback SpecialÃÂ® 6 oz. w/ Fresh Seasonal Mixed Veggies & Sweet Potato,vegetarian
+Outback Steakhouse,Ellicott City,21043,Sweet Glazed Pork Tenderloin w/ Sweet Potato,non-vegetarian
+Outback Steakhouse,Ellicott City,21043,VictoriaÃ¢??s FiletÃÂ® 6 oz. (No Crumb Topping) w/ Fresh Seasonal Mixed Veggies & Sweet Potato,vegetarian
+Pachanga Cocina Mexicana,Ellicott City,21042,Fish Tacos w/ Mexican Rice,non-vegetarian
+Pachanga Cocina Mexicana,Ellicott City,21042,Black Beans,vegan
+Pachanga Cocina Mexicana,Ellicott City,21042,Plato Salud (Vegetarian),vegetarian
+Panera Bread,Columbia,21045,BBQ Chopped Chicken Salad (w/ Dressing on the Side) w/ Whole Grain Baguette,non-vegetarian
+Panera Bread,Columbia,21045,You Pick Two: Half Mediterranean Veggie Sandwich,vegetarian
+Panera Bread,Columbia,21045,Half Classic CafÃÂ© Salad w/ Baked Lays,unknown
+Panera Bread,Columbia,21045,You Pick Two: Half Smoked Turkey Sandwich,non-vegetarian
+Panera Bread,Columbia,21045,Half Classic CafÃÂ© Salad w/ Apple,unknown
+Panera Bread,Columbia,21044,BBQ Chopped Chicken Salad (w/ Dressing on the Side) w/ Whole Grain Baguette,non-vegetarian
+Panera Bread,Columbia,21044,You Pick Two: Half Mediterranean Veggie Sandwich,vegetarian
+Panera Bread,Columbia,21044,Half Classic CafÃÂ© Salad w/ Baked Lays,unknown
+Panera Bread,Columbia,21044,You Pick Two: Half Smoked Turkey Sandwich,non-vegetarian
+Panera Bread,Columbia,21044,Half Classic CafÃÂ© Salad w/ Apple,unknown
+Pasta Blitz,Ellicott City,21043,Chicken Sorrento w/ Broccoli,non-vegetarian
+Pasta Blitz,Ellicott City,21043,Spaghetti Contadina w/ Chicken,non-vegetarian
+Pasta Blitz,Ellicott City,21043,Shrimp Marinara w/ Broccoli,non-vegetarian
+Pasta Blitz,Ellicott City,21043,Garden Salad w/ Shrimp (Dressing on the Side),non-vegetarian
+Pasta Blitz,Ellicott City,21043,One Piece of Garlic Bread,unknown
+Pei Wei Asian Diner,Columbia,21045,Honey Seared Shrimp (Stock-Velveted) w/ Rice on the Side,non-vegetarian
+Pei Wei Asian Diner,Columbia,21045,Sweet & Sour Chicken (Stock-Velveted) w/ Rice on the Side,non-vegetarian
+Peking Chinese Restaurant,Columbia,21046,Lunch (Healthful Choices): Chicken w/ Mushrooms,non-vegetarian
+Peking Chinese Restaurant,Columbia,21046,"Broccoli, Chicken w/ Broccoli, Chicken w/ Vegetables, Shrimp w/ Snow Peas",non-vegetarian
+Peking Chinese Restaurant,Columbia,21046,"Lunch (Healthful Choices): Shrimp w/ Vegetables, Shrimp w/ Broccoli, Vegetables Delight w/ Tofu, Mushroom",non-vegetarian
+Peking Chinese Restaurant,Columbia,21046,Broccoli w/ Tofu,vegan
+PhillyÃ¢??s Best Pizza and Subs,Elkridge,21075,Lite Bruschetta Wrap,unknown
+PhillyÃ¢??s Best Pizza and Subs,Elkridge,21075,Lite Tuna Wrap,non-vegetarian
+PhillyÃ¢??s Best Pizza and Subs,Elkridge,21075,Chicken Caesar Salad w/ Dressing on the Side,non-vegetarian
+PhillyÃ¢??s Best Pizza and Subs,Columbia,21045,Lite Bruschetta Wrap,unknown
+PhillyÃ¢??s Best Pizza and Subs,Columbia,21045,Lite Tuna Wrap,non-vegetarian
+PhillyÃ¢??s Best Pizza and Subs,Columbia,21045,Chicken Caesar Salad w/ Dressing on the Side,non-vegetarian
+Pizza Boli's,Ellicott City,21042,"Half (8Ã¢??Ã¢??) Sliced Turkey Breast w/ Lettuce, Tomato, Onion,",non-vegetarian
+Pizza Boli's,Ellicott City,21042,Mustard,unknown
+Pizza Boli's,Ellicott City,21042,Small Tuna Salad w/ Choice of Dressing on the Side,non-vegetarian
+Pizza Boli's,Ellicott City,21042,Chicken Gyro,non-vegetarian
+Pizza Boli's,Columbia,21044,"Half (8Ã¢??Ã¢??) Sliced Turkey Breast w/ Lettuce, Tomato, Onion,",non-vegetarian
+Pizza Boli's,Columbia,21044,Mustard,unknown
+Pizza Boli's,Columbia,21044,Small Tuna Salad w/ Choice of Dressing on the Side,non-vegetarian
+Pizza Boli's,Columbia,21044,Chicken Gyro,non-vegetarian
+Qdoba,Ellicott City,21042,"Naked Grilled Veggie Burrito with Black Beans, Ranchera Sauce, Pico de Gallo, Roasted Chile Corn, Lettuce, Sour Cream,",vegan
+Qdoba,Ellicott City,21042,Grilled Veggies,vegetarian
+Qdoba,Ellicott City,21042,"Naked Taco Salad with Pulled Pork, Lettuce, Black Bean",non-vegetarian
+Qdoba,Ellicott City,21042,"Corn Salsa,",unknown
+Qdoba,Ellicott City,21042,Fat-Free Picante Ranch,unknown
+Qdoba,Ellicott City,21042,"*KIDÃ¢??S MENU ITEM*: LilÃ¢?? Naked Burrito (w/ Black Beans, Rice, Lettuce, Pico de Gallo) w/ Applesauce",vegan
+Qdoba,Ellicott City,21042,Plain Low-Fat 1% Milk,unknown
+Qdoba,Columbia,21045,"Naked Grilled Veggie Burrito with Black Beans, Ranchera Sauce, Pico de Gallo, Roasted Chile Corn, Lettuce, Sour Cream,",vegan
+Qdoba,Columbia,21045,Grilled Veggies,vegetarian
+Qdoba,Columbia,21045,"Naked Taco Salad with Pulled Pork, Lettuce, Black Bean",non-vegetarian
+Qdoba,Columbia,21045,"Corn Salsa,",unknown
+Qdoba,Columbia,21045,Fat-Free Picante Ranch,unknown
+Qdoba,Columbia,21045,"*KIDÃ¢??S MENU ITEM*: LilÃ¢?? Naked Burrito (w/ Black Beans, Rice, Lettuce, Pico de Gallo) w/ Applesauce",vegan
+Qdoba,Columbia,21045,Plain Low-Fat 1% Milk,unknown
+Quiznos Subs,Elkridge,21075,Small Honey Bourbon Chicken on Wheat w/ Baked Lays,non-vegetarian
+Quiznos Subs,Elkridge,21075,Roadhouse Steak Sammie,non-vegetarian
+Quiznos Subs,Elkridge,21075,Cantina Chicken Sammie w/ Baked Lays,non-vegetarian
+Quiznos Subs,Elkridge,21075,Small Harvest Chicken on Wheat,non-vegetarian
+Ranazul,Fulton,20759,Artichoke Salad w/ Chicken (No Manchego Cheese),non-vegetarian
+Ranazul,Fulton,20759,Ceviche w/ Round Crackers,unknown
+Red Robin,Columbia,21045,Simply Grilled Chicken Sandwich w/ Melon Wedges,non-vegetarian
+Red Robin,Columbia,21045,Simply Grilled Chicken Salad w/o Cheese (w/ Dressing on the Side),non-vegetarian
+River Hill Sports Grille,Clarksville,21029,Seared Ahi Tuna Salad w/ Toasted Baguette,non-vegetarian
+River Hill Sports Grille,Clarksville,21029,Dressing on the Side,unknown
+River Hill Sports Grille,Clarksville,21029,Turkey Burger w/ Grilled Vegetables,non-vegetarian
+River Hill Sports Grille,Clarksville,21029,Garden Burger w/ Fruit,unknown
+River Hill Sports Grille,Clarksville,21029,Imperial Tilapia w/ Steamed Broccoli,non-vegetarian
+River Hill Sports Grille,Clarksville,21029,Imperial Sauce on the Side,unknown
+Sakura Japanese Steakhouse,Ellicott City,21042,Sashimi Regular w/o Miso Soup,unknown
+Sakura Japanese Steakhouse,Ellicott City,21042,Tofu Dinner EntrÃÂ©e w/o Shoyu Onion Soup,vegan
+Sakura Japanese Steakhouse,Ellicott City,21042,Shrimp & Scallops EntrÃÂ©e w/o Shoyu Onion Soup,non-vegetarian
+Shanty Grille,Ellicott City,21042,Chopped House Salad with Grilled Chicken,non-vegetarian
+Shanty Grille,Ellicott City,21042,French Dressing,unknown
+Shanty Grille,Ellicott City,21042,Honolulu Ahi Bowl with Artisan Bread (No Fried Tortilla Shell),non-vegetarian
+Shanty Grille,Ellicott City,21042,Grilled Avocado Salad with Artisan Bread,unknown
+Shanty Grille,Ellicott City,21042,Vinaigrette on the Side,unknown
+Smoothie King,Columbia,21045,20 oz. Chocolate Gladiator with Black Cherry,unknown
+Smoothie King,Columbia,21045,20 oz. Vanilla Gladiator with Banana,unknown
+Stella Notte,Ellicott City,21043,Ginger,unknown
+Stella Notte,Ellicott City,21043,Shrimp Scampi (Lunch Portion),non-vegetarian
+Stella Notte,Ellicott City,21043,Chicken Piccata,non-vegetarian
+Stella Notte,Ellicott City,21043,Large Stella Notte House Salad w/ Shrimp (Dressing on the Side),non-vegetarian
+Subway,Jessup,20794,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Jessup,20794,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Jessup,20794,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Jessup,20794,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Jessup,20794,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Ellicott City,21043,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Ellicott City,21043,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Ellicott City,21043,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Ellicott City,21043,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Ellicott City,21043,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Ellicott City,21042,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Ellicott City,21042,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Ellicott City,21042,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Ellicott City,21042,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Ellicott City,21042,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Woodstock,21163,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Woodstock,21163,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Woodstock,21163,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Woodstock,21163,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Woodstock,21163,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Elkridge,21075,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Elkridge,21075,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Elkridge,21075,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Elkridge,21075,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Elkridge,21075,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Columbia,21045,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Columbia,21045,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Columbia,21045,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Columbia,21045,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Columbia,21045,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Highland,20777,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Highland,20777,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Highland,20777,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Highland,20777,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Highland,20777,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Columbia,21045,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Columbia,21045,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Columbia,21045,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Columbia,21045,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Columbia,21045,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Clarksville,21029,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Clarksville,21029,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Clarksville,21029,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Clarksville,21029,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Clarksville,21029,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Ellicott City,21042,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Ellicott City,21042,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Ellicott City,21042,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Ellicott City,21042,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Ellicott City,21042,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Columbia,21044,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Columbia,21044,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Columbia,21044,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Columbia,21044,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Columbia,21044,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Columbia,21046,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Columbia,21046,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Columbia,21046,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Columbia,21046,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Columbia,21046,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Columbia,21044,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Columbia,21044,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Columbia,21044,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Columbia,21044,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Columbia,21044,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Laurel,20723,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Laurel,20723,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Laurel,20723,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Laurel,20723,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Laurel,20723,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Woodbine,21797,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Woodbine,21797,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Woodbine,21797,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Woodbine,21797,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Woodbine,21797,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Columbia,21044,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Columbia,21044,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Columbia,21044,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Columbia,21044,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Columbia,21044,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Columbia,21045,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Columbia,21045,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Columbia,21045,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Columbia,21045,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Columbia,21045,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Laurel,20723,6-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Laurel,20723,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Laurel,20723,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Laurel,20723,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Laurel,20723,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Ellicott City,21043,06-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Ellicott City,21043,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Ellicott City,21043,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Ellicott City,21043,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Ellicott City,21043,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Elkridge,21075,06-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Elkridge,21075,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Elkridge,21075,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Elkridge,21075,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Elkridge,21075,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Subway,Jessup,20794,06-Inch Oven Roasted Chicken Breast Sandwich on Wheat Bread w/ Sun Chips,non-vegetarian
+Subway,Jessup,20794,6-Inch Sweet Onion Chicken Teriyaki on Wheat Bread w/ Apple Slices,non-vegetarian
+Subway,Jessup,20794,6-Inch Roast Beef Sandwich on Wheat Bread w/ Baked Lays,non-vegetarian
+Subway,Jessup,20794,6-Inch Turkey Breast on Wheat w/ Baked Lays,non-vegetarian
+Subway,Jessup,20794,6-inch Veggie Patty w/ Baked Lays (Vegetarian),vegetarian
+Sushi King,Columbia,21045,Sashimi Roll w/ Green Salad (w/ Ginger Dressing on the Side),unknown
+Sushi King,Columbia,21045,Cooked Clear Seafood Roll,unknown
+Sushi King,Columbia,21045,Mango Shrimp Salad,non-vegetarian
+Taco Bell,Columbia,21044,2 Fresco Grilled Steak Soft Tacos,non-vegetarian
+Taco Bell,Columbia,21044,2 Fresco Chicken Soft Tacos,non-vegetarian
+Taco Bell,Columbia,21044,Fresco Bean Burrito,unknown
+Taco Bell,Columbia,21045,2 Fresco Grilled Steak Soft Tacos,non-vegetarian
+Taco Bell,Columbia,21045,2 Fresco Chicken Soft Tacos,non-vegetarian
+Taco Bell,Columbia,21045,Fresco Bean Burrito,unknown
+Taco Bell,Jessup,20794,2 Fresco Grilled Steak Soft Tacos,non-vegetarian
+Taco Bell,Jessup,20794,2 Fresco Chicken Soft Tacos,non-vegetarian
+Taco Bell,Jessup,20794,Fresco Bean Burrito,unknown
+Taco Bell/KFC,Elkridge,21075,2 Fresco Grilled Steak Soft Tacos,non-vegetarian
+Taco Bell/KFC,Elkridge,21075,2 Fresco Chicken Soft Tacos,non-vegetarian
+Taco Bell/KFC,Elkridge,21075,Grilled Chicken Breast w/ Green Beans Side,non-vegetarian
+Taco Bell/KFC,Elkridge,21075,Fresco Bean Burrito,unknown
+Ten Oaks Tavern,Glenelg,21737,Garden Salad w/ Seared Ahi Tuna (Dressing on the Side),non-vegetarian
+Ten Oaks Tavern,Glenelg,21737,Garden Salad w/ Grilled Chicken (Dressing on the Side),non-vegetarian
+Ten Oaks Tavern,Glenelg,21737,Utilizes Ingredients from Local Farms/Markets,unknown
+Trattoria Amore,Ellicott City,21042,"Lunch: Chicken Piccata w/ Salad, Chicken Marsala w/ Spaghetti, Shrimp alla Marinara w/ Broccoli",non-vegetarian
+Trattoria Amore,Ellicott City,21042,"Spaghetti, Shrimp alla Fradiavolo w/ Broccoli",non-vegetarian
+Trattoria Amore,Ellicott City,21042,Spaghetti,unknown
+Trattoria Amore,Ellicott City,21042,"Dinner: Chicken Piccata w/ Salad, Chicken Marsala w/ Spaghetti, Shrimp alla Marinara w/ Broccoli",non-vegetarian
+Trattoria Amore,Ellicott City,21042,"Spaghetti, Shrimp alla Fradiavolo w/ Broccoli",non-vegetarian
+Trattoria Amore,Ellicott City,21042,Spaghetti,unknown
+Trattoria Montese,Marriottsville,21104,"Lunch: Chicken Piccata w/ Salad, Chicken Marsala w/ Spaghetti, Shrimp alla Marinara w/ Broccoli",non-vegetarian
+Trattoria Montese,Marriottsville,21104,"Spaghetti, Shrimp alla Fradiavolo w/ Broccoli",non-vegetarian
+Trattoria Montese,Marriottsville,21104,Spaghetti,unknown
+Trattoria Montese,Marriottsville,21104,"Dinner: Chicken Piccata w/ Salad, Chicken Marsala w/ Spaghetti, Shrimp alla Marinara w/ Broccoli",non-vegetarian
+Trattoria Montese,Marriottsville,21104,"Spaghetti, Shrimp alla Fradiavolo w/ Broccoli",non-vegetarian
+Trattoria Montese,Marriottsville,21104,Spaghetti,unknown
+Upper Crust Pizzeria & Deli,Columbia,21045,Tuna Wrap Sandwich,non-vegetarian
+Upper Crust Pizzeria & Deli,Columbia,21045,Tuna Salad w/ Fat-Free Raspberry Vinaigrette,non-vegetarian
+Vocelli Pizza,Ellicott City,21042,Tuscan Grilled Chicken Salad (w/o Cheese) w/ Dressing on the Side,non-vegetarian
+Vocelli Pizza,Ellicott City,21042,Grilled Chicken Caesar Salad w/ Dressing on the Side,non-vegetarian
+Vocelli Pizza,Ellicott City,21042,Offers Healthy Substitutions,unknown
+WendyÃ¢??s,Laurel,20723,Ultimate Chicken Grill w/ Apple Slices,non-vegetarian
+WendyÃ¢??s,Laurel,20723,Grilled Chicken Go Wrap w/ Garden Side Salad,non-vegetarian
+WendyÃ¢??s,Laurel,20723,Garden Side Salad w/o Croutons,unknown
+WendyÃ¢??s,Laurel,20723,Small Chili,unknown
+WendyÃ¢??s,Elkridge,21075,Ultimate Chicken Grill w/ Apple Slices,non-vegetarian
+WendyÃ¢??s,Elkridge,21075,Grilled Chicken Go Wrap w/ Garden Side Salad,non-vegetarian
+WendyÃ¢??s,Elkridge,21075,Garden Side Salad w/o Croutons,unknown
+WendyÃ¢??s,Elkridge,21075,Small Chili,unknown
+WendyÃ¢??s,Clarksville,21029,Ultimate Chicken Grill w/ Apple Slices,non-vegetarian
+WendyÃ¢??s,Clarksville,21029,Grilled Chicken Go Wrap w/ Garden Side Salad,non-vegetarian
+WendyÃ¢??s,Clarksville,21029,Garden Side Salad w/o Croutons,unknown
+WendyÃ¢??s,Clarksville,21029,Small Chili,unknown
+WendyÃ¢??s,Columbia,21045,Ultimate Chicken Grill w/ Apple Slices,non-vegetarian
+WendyÃ¢??s,Columbia,21045,Grilled Chicken Go Wrap w/ Garden Side Salad,non-vegetarian
+WendyÃ¢??s,Columbia,21045,Garden Side Salad w/o Croutons,unknown
+WendyÃ¢??s,Columbia,21045,Small Chili,unknown
+WendyÃ¢??s,Columbia,21045,Ultimate Chicken Grill w/ Apple Slices,non-vegetarian
+WendyÃ¢??s,Columbia,21045,Grilled Chicken Go Wrap w/ Garden Side Salad,non-vegetarian
+WendyÃ¢??s,Columbia,21045,Garden Side Salad w/o Croutons,unknown
+WendyÃ¢??s,Columbia,21045,Small Chili,unknown
